@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|c:\\users\\sudeepto.chattaraj\\source\\repos\\otelierfunctionhotelbooking\\otelierfunctionhotelbooking\\middleware\\realjwtvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|solutionrelative:otelierfunctionhotelbooking\\middleware\\realjwtvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|c:\\users\\sudeepto.chattaraj\\source\\repos\\otelierfunctionhotelbooking\\otelierfunctionhotelbooking\\middleware\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|solutionrelative:otelierfunctionhotelbooking\\middleware\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|c:\\users\\sudeepto.chattaraj\\source\\repos\\otelierfunctionhotelbooking\\otelierfunctionhotelbooking\\functions\\gethotelsfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|solutionrelative:otelierfunctionhotelbooking\\functions\\gethotelsfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|c:\\users\\sudeepto.chattaraj\\source\\repos\\otelierfunctionhotelbooking\\otelierfunctionhotelbooking\\functions\\getbookingsfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|solutionrelative:otelierfunctionhotelbooking\\functions\\getbookingsfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|c:\\users\\sudeepto.chattaraj\\source\\repos\\otelierfunctionhotelbooking\\otelierfunctionhotelbooking\\functions\\createbookingfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|solutionrelative:otelierfunctionhotelbooking\\functions\\createbookingfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|c:\\users\\sudeepto.chattaraj\\source\\repos\\otelierfunctionhotelbooking\\otelierfunctionhotelbooking\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|solutionrelative:otelierfunctionhotelbooking\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|c:\\users\\sudeepto.chattaraj\\source\\repos\\otelierfunctionhotelbooking\\otelierfunctionhotelbooking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFE10DE7-B7C9-4F1A-8E4C-43C6ED261AC9}|OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking.csproj|solutionrelative:otelierfunctionhotelbooking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1139089979:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1330258491:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RealJwtValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Middleware\\RealJwtValidator.cs",
+              "RelativeDocumentMoniker": "OtelierFunctionHotelBooking\\Middleware\\RealJwtValidator.cs",
+              "ToolTip": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Middleware\\RealJwtValidator.cs",
+              "RelativeToolTip": "OtelierFunctionHotelBooking\\Middleware\\RealJwtValidator.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:27:52.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Middleware\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "OtelierFunctionHotelBooking\\Middleware\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Middleware\\AppDbContext.cs",
+              "RelativeToolTip": "OtelierFunctionHotelBooking\\Middleware\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:27:50.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetHotelsFunction.cs",
+              "DocumentMoniker": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Functions\\GetHotelsFunction.cs",
+              "RelativeDocumentMoniker": "OtelierFunctionHotelBooking\\Functions\\GetHotelsFunction.cs",
+              "ToolTip": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Functions\\GetHotelsFunction.cs",
+              "RelativeToolTip": "OtelierFunctionHotelBooking\\Functions\\GetHotelsFunction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:27:49.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetBookingsFunction.cs",
+              "DocumentMoniker": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Functions\\GetBookingsFunction.cs",
+              "RelativeDocumentMoniker": "OtelierFunctionHotelBooking\\Functions\\GetBookingsFunction.cs",
+              "ToolTip": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Functions\\GetBookingsFunction.cs",
+              "RelativeToolTip": "OtelierFunctionHotelBooking\\Functions\\GetBookingsFunction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:27:40.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateBookingFunction.cs",
+              "DocumentMoniker": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Functions\\CreateBookingFunction.cs",
+              "RelativeDocumentMoniker": "OtelierFunctionHotelBooking\\Functions\\CreateBookingFunction.cs",
+              "ToolTip": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Functions\\CreateBookingFunction.cs",
+              "RelativeToolTip": "OtelierFunctionHotelBooking\\Functions\\CreateBookingFunction.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:27:39.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\local.settings.json",
+              "RelativeDocumentMoniker": "OtelierFunctionHotelBooking\\local.settings.json",
+              "ToolTip": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\local.settings.json",
+              "RelativeToolTip": "OtelierFunctionHotelBooking\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T13:26:23.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Program.cs",
+              "RelativeDocumentMoniker": "OtelierFunctionHotelBooking\\Program.cs",
+              "ToolTip": "C:\\Users\\Sudeepto.Chattaraj\\source\\repos\\OtelierFunctionHotelBooking\\OtelierFunctionHotelBooking\\Program.cs",
+              "RelativeToolTip": "OtelierFunctionHotelBooking\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:26:20.638Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

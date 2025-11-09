@@ -1,0 +1,22 @@
+# Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+
+# Local settings
+local.settings.json
+
+# Publish / deploy folders
+publish/
+
+# Logs
+*.log
+
+# JetBrains Rider
+.idea/
+
+# Other temporary files
+*.swp
